@@ -1,5 +1,3 @@
-# RD4F-Database and RD4F-Tool wiki !
-
 ## About RD4F-Database
 
 ### What is RD4F Database?
